@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Generated PPT scratch assets (keep final .pptx or scripts)
+scripts/_ppt_assets/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
